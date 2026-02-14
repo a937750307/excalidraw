@@ -1,0 +1,130 @@
+<!-- 本项目集成了 Excalidraw（https://github.com/excalidraw/excalidraw），感谢其开源贡献。 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>白板绘图</title>
+	<style>
+		body, html {
+			height: 100%;
+			margin: 0;
+			padding: 0;
+			overflow-x: hidden;
+		}
+		.excalidraw-iframe {
+			width: 100%;
+			height: 100vh;
+			border: none;
+			display: block;
+		}
+		#navbar {
+			width: 100%;
+			height: 50px;
+			background: #000;
+			color: #fff;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 0 32px;
+			box-sizing: border-box;
+			border-bottom: 2px solid #000;
+		}
+		#navbar .nav-title {
+			font-size: 1.3em;
+			font-weight: bold;
+			color: #fff;
+			text-shadow: 0 1px 2px rgba(0,0,0,0.12);
+		}
+		#navbar .nav-links {
+			display: flex;
+			align-items: center;
+		}
+		#navbar .nav-links a {
+			color: #fff;
+			text-decoration: none;
+			margin-right: 24px;
+		}
+		#navbar .nav-links a:last-child {
+			margin-right: 0;
+		}
+		@media (max-width: 600px) {
+			#navbar {
+				padding: 0 10px;
+				height: 44px;
+			}
+			#navbar .nav-title {
+				font-size: 1em;
+			}
+			#navbar .nav-links a {
+				margin-right: 12px;
+				font-size: 0.95em;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div id="navbar">
+		<div class="nav-title">白板绘图</div>
+		<div class="nav-links">
+			<a href="https://www.937788.xyz/">忆痕·发布页</a>
+			<a href="https://github.com/a937750307s">Github</a>
+		</div>
+	</div>
+	<div style="width:100%;height:calc(100vh - 50px);overflow:hidden;">
+		<iframe class="excalidraw-iframe" src="https://excalidraw.com/" allowfullscreen style="margin-top:0;width:100%;height:100%;display:block;"></iframe>
+	</div>
+</body>
+	<div id="footer-info">
+		<span class="footer-tips">本站内容仅供学习和交流，非商业用途</span>
+		<a class="footer-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">浙ICP备2025187466号</a>
+		<a class="footer-link" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=33030402001483" target="_blank" rel="noopener">
+			<img src="https://www.937788.xyz/gonganbeian.png" alt="公安备案" style="height:18px;vertical-align:middle;margin-right:4px;">浙公网安备33030402001483号
+		</a>
+	</div>
+	<style>
+		#footer-info {
+			width: 100vw;
+			box-sizing: border-box;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 32px;
+			font-size: 0.98em;
+			padding: 12px 0 8px 0;
+			background: #111;
+			color: #fff;
+			border-top: 1px solid #222;
+			box-shadow: none;
+			position: static;
+		}
+		#footer-info .footer-tips {
+			color: #ffe066;
+			font-weight: 500;
+		}
+		#footer-info .footer-link {
+			color: #ffffff;
+			text-decoration: none;
+			margin: 0 2px;
+			display: flex;
+			align-items: center;
+		}
+		#footer-info .footer-link:hover {
+			text-decoration: underline;
+		}
+		@media (max-width: 600px) {
+			#footer-info {
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				gap: 4px;
+				font-size: 0.75em;
+				padding: 10px 8px 8px 8px;
+				text-align: center;
+			}
+			#footer-info .footer-link {
+				margin: 0;
+			}
+		}
+	</style>
+</html>
